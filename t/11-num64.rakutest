@@ -30,8 +30,8 @@ subtest 'higher moments' => {
   my @data = ^10;
   my $mean = mean(@data);
   my $sd   = sd(@data);
-  is-approx skew(@data), 5.421010862427522e-20, :rel-tol(10⁻¹²), 'skew';
-  is-approx skew-m-sd(@data, $mean, $sd), 5.421010862427522e-20, :rel-tol(10⁻¹²), 'skew with given mean and sd';
+  is-approx skew(@data), 5.421010862427522e-20, :abs-tol(10⁻¹²), 'skew';
+  is-approx skew-m-sd(@data, $mean, $sd), 5.421010862427522e-20, :abs-tol(10⁻¹²), 'skew with given mean and sd';
   is-approx kurtosis(@data), -1.561636363636364, :rel-tol(10⁻¹²), 'kurtosis';
   is-approx kurtosis-m-sd(@data, $mean, $sd), -1.561636363636364, :rel-tol(10⁻¹²), 'kurtosis with given mean and sd';
 }

@@ -30,8 +30,8 @@ subtest 'higher moments' => {
   my CArray[int64] $data .= new: ^10;
   my num64 $mean = gsl_stats_long_mean($data, 1, 10);
   my num64 $sd   = gsl_stats_long_sd($data, 1, 10);
-  is-approx gsl_stats_long_skew($data, 1, 10), 5.421010862427522e-20, :rel-tol(10⁻¹²), 'skew';
-  is-approx gsl_stats_long_skew_m_sd($data, 1, 10, $mean, $sd), 5.421010862427522e-20, :rel-tol(10⁻¹²), 'skew with mean and sd';
+  is-approx gsl_stats_long_skew($data, 1, 10), 5.421010862427522e-20, :abs-tol(10⁻¹²), 'skew';
+  is-approx gsl_stats_long_skew_m_sd($data, 1, 10, $mean, $sd), 5.421010862427522e-20, :abs-tol(10⁻¹²), 'skew with mean and sd';
   is-approx gsl_stats_long_kurtosis($data, 1, 10), -1.561636363636364, :rel-tol(10⁻¹²), 'kurtosis';
   is-approx gsl_stats_long_kurtosis_m_sd($data, 1, 10, $mean, $sd), -1.561636363636364, :rel-tol(10⁻¹²), 'kurtosis with mean and sd';
 }
