@@ -2,6 +2,9 @@ Revision history for Math-Libgsl-Statistics
 
 {{$NEXT}}
 
+0.0.3  2026-12-19T20:39:24Z
+    - Add support for MacOS
+
 0.0.2  2022-12-06T11:04:39+01:00
     - Use zef ecosystem
 

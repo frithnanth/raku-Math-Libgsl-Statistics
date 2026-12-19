@@ -6,7 +6,7 @@
   "build-depends": [
   ],
   "depends": [
-	"Math::Libgsl::Constants:ver<0.0.14+>"
+    "Math::Libgsl::Constants:ver<0.0.14+>"
   ],
   "description": "An interface to libgsl, the Gnu Scientific Library - Statistics",
   "license": "Artistic-2.0",
@@ -36,7 +36,7 @@
   },
   "resources": [
   ],
-  "source-url": "git://github.com/frithnanth/raku-Math-Libgsl-Statistics.git",
+  "source-url": "https://github.com/frithnanth/raku-Math-Libgsl-Statistics.git",
   "tags": [
     "math",
     "nativecall",
