@@ -3,17 +3,10 @@ use v6;
 unit module Math::Libgsl::Raw::Statistics::Int8:ver<0.0.2>:auth<zef:FRITH>;
 
 use NativeCall;
+use Math::Libgsl::Constants;
 
 sub LIB {
-  run('/sbin/ldconfig', '-p', :chomp, :out)
-    .out
-    .slurp(:close)
-    .split("\n")
-    .grep(/^ \s+ libgsl\.so\. \d+ /)
-    .sort
-    .head
-    .comb(/\S+/)
-    .head;
+  $DYLIB-LOC
 }
 
 # Mean, Standard Deviation and Variance
